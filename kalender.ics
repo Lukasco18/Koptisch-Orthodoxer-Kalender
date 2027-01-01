@@ -3568,4 +3568,283 @@ SUMMARY:📅 22. Hathor (Hatour) 1744 | 🥗 Geburtsfasten (Mittwoch/Freitag - S
 DESCRIPTION:Koptisches Datum: 22. Hathor (Hatour) 1744\nStatus: 🥗 Geburtsfasten (Mittwoch/Freitag - Streng)
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:coptic-20271202-5d16a1@kalender
+DTSTAMP:20270101T060328Z
+DTSTART;VALUE=DATE:20271202
+DTEND;VALUE=DATE:20271203
+SUMMARY:📅 23. Hathor (Hatour) 1744 | 🐟 Geburtsfasten (Fisch erlaubt)
+DESCRIPTION:Koptisches Datum: 23. Hathor (Hatour) 1744\nStatus: 🐟 Geburtsfasten (Fisch erlaubt)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:coptic-20271203-a725b8@kalender
+DTSTAMP:20270101T060328Z
+DTSTART;VALUE=DATE:20271203
+DTEND;VALUE=DATE:20271204
+SUMMARY:📅 24. Hathor (Hatour) 1744 | 🥗 Geburtsfasten (Mittwoch/Freitag - Streng)
+DESCRIPTION:Koptisches Datum: 24. Hathor (Hatour) 1744\nStatus: 🥗 Geburtsfasten (Mittwoch/Freitag - Streng)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:coptic-20271204-107eba@kalender
+DTSTAMP:20270101T060328Z
+DTSTART;VALUE=DATE:20271204
+DTEND;VALUE=DATE:20271205
+SUMMARY:📅 25. Hathor (Hatour) 1744 | 🐟 Geburtsfasten (Fisch erlaubt)
+DESCRIPTION:Koptisches Datum: 25. Hathor (Hatour) 1744\nStatus: 🐟 Geburtsfasten (Fisch erlaubt)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:coptic-20271205-bffbcb@kalender
+DTSTAMP:20270101T060328Z
+DTSTART;VALUE=DATE:20271205
+DTEND;VALUE=DATE:20271206
+SUMMARY:📅 26. Hathor (Hatour) 1744 | 🐟 Geburtsfasten (Fisch erlaubt)
+DESCRIPTION:Koptisches Datum: 26. Hathor (Hatour) 1744\nStatus: 🐟 Geburtsfasten (Fisch erlaubt)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:coptic-20271206-b281d3@kalender
+DTSTAMP:20270101T060328Z
+DTSTART;VALUE=DATE:20271206
+DTEND;VALUE=DATE:20271207
+SUMMARY:📅 27. Hathor (Hatour) 1744 | 🐟 Geburtsfasten (Fisch erlaubt)
+DESCRIPTION:Koptisches Datum: 27. Hathor (Hatour) 1744\nStatus: 🐟 Geburtsfasten (Fisch erlaubt)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:coptic-20271207-0bc698@kalender
+DTSTAMP:20270101T060328Z
+DTSTART;VALUE=DATE:20271207
+DTEND;VALUE=DATE:20271208
+SUMMARY:📅 28. Hathor (Hatour) 1744 | 🐟 Geburtsfasten (Fisch erlaubt)
+DESCRIPTION:Koptisches Datum: 28. Hathor (Hatour) 1744\nStatus: 🐟 Geburtsfasten (Fisch erlaubt)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:coptic-20271208-915087@kalender
+DTSTAMP:20270101T060328Z
+DTSTART;VALUE=DATE:20271208
+DTEND;VALUE=DATE:20271209
+SUMMARY:📅 29. Hathor (Hatour) 1744 | 🥗 Geburtsfasten (Mittwoch/Freitag - Streng)
+DESCRIPTION:Koptisches Datum: 29. Hathor (Hatour) 1744\nStatus: 🥗 Geburtsfasten (Mittwoch/Freitag - Streng)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:coptic-20271209-4404f1@kalender
+DTSTAMP:20270101T060328Z
+DTSTART;VALUE=DATE:20271209
+DTEND;VALUE=DATE:20271210
+SUMMARY:📅 30. Hathor (Hatour) 1744 | 🐟 Geburtsfasten (Fisch erlaubt)
+DESCRIPTION:Koptisches Datum: 30. Hathor (Hatour) 1744\nStatus: 🐟 Geburtsfasten (Fisch erlaubt)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:coptic-20271210-47f8db@kalender
+DTSTAMP:20270101T060328Z
+DTSTART;VALUE=DATE:20271210
+DTEND;VALUE=DATE:20271211
+SUMMARY:📅 1. Koiak (Kiahk) 1744 | 🥗 Geburtsfasten (Mittwoch/Freitag - Streng)
+DESCRIPTION:Koptisches Datum: 1. Koiak (Kiahk) 1744\nStatus: 🥗 Geburtsfasten (Mittwoch/Freitag - Streng)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:coptic-20271211-a8c3de@kalender
+DTSTAMP:20270101T060328Z
+DTSTART;VALUE=DATE:20271211
+DTEND;VALUE=DATE:20271212
+SUMMARY:📅 2. Koiak (Kiahk) 1744 | 🐟 Geburtsfasten (Fisch erlaubt)
+DESCRIPTION:Koptisches Datum: 2. Koiak (Kiahk) 1744\nStatus: 🐟 Geburtsfasten (Fisch erlaubt)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:coptic-20271212-461d00@kalender
+DTSTAMP:20270101T060328Z
+DTSTART;VALUE=DATE:20271212
+DTEND;VALUE=DATE:20271213
+SUMMARY:📅 3. Koiak (Kiahk) 1744 | 🐟 Geburtsfasten (Fisch erlaubt)
+DESCRIPTION:Koptisches Datum: 3. Koiak (Kiahk) 1744\nStatus: 🐟 Geburtsfasten (Fisch erlaubt)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:coptic-20271213-599a84@kalender
+DTSTAMP:20270101T060328Z
+DTSTART;VALUE=DATE:20271213
+DTEND;VALUE=DATE:20271214
+SUMMARY:📅 4. Koiak (Kiahk) 1744 | 🐟 Geburtsfasten (Fisch erlaubt)
+DESCRIPTION:Koptisches Datum: 4. Koiak (Kiahk) 1744\nStatus: 🐟 Geburtsfasten (Fisch erlaubt)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:coptic-20271214-1b1931@kalender
+DTSTAMP:20270101T060328Z
+DTSTART;VALUE=DATE:20271214
+DTEND;VALUE=DATE:20271215
+SUMMARY:📅 5. Koiak (Kiahk) 1744 | 🐟 Geburtsfasten (Fisch erlaubt)
+DESCRIPTION:Koptisches Datum: 5. Koiak (Kiahk) 1744\nStatus: 🐟 Geburtsfasten (Fisch erlaubt)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:coptic-20271215-b085ea@kalender
+DTSTAMP:20270101T060328Z
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271216
+SUMMARY:📅 6. Koiak (Kiahk) 1744 | 🥗 Geburtsfasten (Mittwoch/Freitag - Streng)
+DESCRIPTION:Koptisches Datum: 6. Koiak (Kiahk) 1744\nStatus: 🥗 Geburtsfasten (Mittwoch/Freitag - Streng)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:coptic-20271216-4cc0b5@kalender
+DTSTAMP:20270101T060328Z
+DTSTART;VALUE=DATE:20271216
+DTEND;VALUE=DATE:20271217
+SUMMARY:📅 7. Koiak (Kiahk) 1744 | 🐟 Geburtsfasten (Fisch erlaubt)
+DESCRIPTION:Koptisches Datum: 7. Koiak (Kiahk) 1744\nStatus: 🐟 Geburtsfasten (Fisch erlaubt)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:coptic-20271217-e3f69c@kalender
+DTSTAMP:20270101T060328Z
+DTSTART;VALUE=DATE:20271217
+DTEND;VALUE=DATE:20271218
+SUMMARY:📅 8. Koiak (Kiahk) 1744 | 🥗 Geburtsfasten (Mittwoch/Freitag - Streng)
+DESCRIPTION:Koptisches Datum: 8. Koiak (Kiahk) 1744\nStatus: 🥗 Geburtsfasten (Mittwoch/Freitag - Streng)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:coptic-20271218-7eb41c@kalender
+DTSTAMP:20270101T060328Z
+DTSTART;VALUE=DATE:20271218
+DTEND;VALUE=DATE:20271219
+SUMMARY:📅 9. Koiak (Kiahk) 1744 | 🐟 Geburtsfasten (Fisch erlaubt)
+DESCRIPTION:Koptisches Datum: 9. Koiak (Kiahk) 1744\nStatus: 🐟 Geburtsfasten (Fisch erlaubt)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:coptic-20271219-06d394@kalender
+DTSTAMP:20270101T060328Z
+DTSTART;VALUE=DATE:20271219
+DTEND;VALUE=DATE:20271220
+SUMMARY:📅 10. Koiak (Kiahk) 1744 | 🐟 Geburtsfasten (Fisch erlaubt)
+DESCRIPTION:Koptisches Datum: 10. Koiak (Kiahk) 1744\nStatus: 🐟 Geburtsfasten (Fisch erlaubt)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:coptic-20271220-4e6ee6@kalender
+DTSTAMP:20270101T060328Z
+DTSTART;VALUE=DATE:20271220
+DTEND;VALUE=DATE:20271221
+SUMMARY:📅 11. Koiak (Kiahk) 1744 | 🐟 Geburtsfasten (Fisch erlaubt)
+DESCRIPTION:Koptisches Datum: 11. Koiak (Kiahk) 1744\nStatus: 🐟 Geburtsfasten (Fisch erlaubt)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:coptic-20271221-764ee2@kalender
+DTSTAMP:20270101T060328Z
+DTSTART;VALUE=DATE:20271221
+DTEND;VALUE=DATE:20271222
+SUMMARY:📅 12. Koiak (Kiahk) 1744 | 🐟 Geburtsfasten (Fisch erlaubt)
+DESCRIPTION:Koptisches Datum: 12. Koiak (Kiahk) 1744\nStatus: 🐟 Geburtsfasten (Fisch erlaubt)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:coptic-20271222-8a7c58@kalender
+DTSTAMP:20270101T060328Z
+DTSTART;VALUE=DATE:20271222
+DTEND;VALUE=DATE:20271223
+SUMMARY:📅 13. Koiak (Kiahk) 1744 | 🥗 Geburtsfasten (Mittwoch/Freitag - Streng)
+DESCRIPTION:Koptisches Datum: 13. Koiak (Kiahk) 1744\nStatus: 🥗 Geburtsfasten (Mittwoch/Freitag - Streng)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:coptic-20271223-6765d0@kalender
+DTSTAMP:20270101T060328Z
+DTSTART;VALUE=DATE:20271223
+DTEND;VALUE=DATE:20271224
+SUMMARY:📅 14. Koiak (Kiahk) 1744 | 🐟 Geburtsfasten (Fisch erlaubt)
+DESCRIPTION:Koptisches Datum: 14. Koiak (Kiahk) 1744\nStatus: 🐟 Geburtsfasten (Fisch erlaubt)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:coptic-20271224-b9ccb3@kalender
+DTSTAMP:20270101T060328Z
+DTSTART;VALUE=DATE:20271224
+DTEND;VALUE=DATE:20271225
+SUMMARY:📅 15. Koiak (Kiahk) 1744 | 🥗 Geburtsfasten (Mittwoch/Freitag - Streng)
+DESCRIPTION:Koptisches Datum: 15. Koiak (Kiahk) 1744\nStatus: 🥗 Geburtsfasten (Mittwoch/Freitag - Streng)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:coptic-20271225-393699@kalender
+DTSTAMP:20270101T060328Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:📅 16. Koiak (Kiahk) 1744 | 🐟 Geburtsfasten (Fisch erlaubt)
+DESCRIPTION:Koptisches Datum: 16. Koiak (Kiahk) 1744\nStatus: 🐟 Geburtsfasten (Fisch erlaubt)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:coptic-20271226-7c4dfc@kalender
+DTSTAMP:20270101T060328Z
+DTSTART;VALUE=DATE:20271226
+DTEND;VALUE=DATE:20271227
+SUMMARY:📅 17. Koiak (Kiahk) 1744 | 🐟 Geburtsfasten (Fisch erlaubt)
+DESCRIPTION:Koptisches Datum: 17. Koiak (Kiahk) 1744\nStatus: 🐟 Geburtsfasten (Fisch erlaubt)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:coptic-20271227-828122@kalender
+DTSTAMP:20270101T060328Z
+DTSTART;VALUE=DATE:20271227
+DTEND;VALUE=DATE:20271228
+SUMMARY:📅 18. Koiak (Kiahk) 1744 | 🐟 Geburtsfasten (Fisch erlaubt)
+DESCRIPTION:Koptisches Datum: 18. Koiak (Kiahk) 1744\nStatus: 🐟 Geburtsfasten (Fisch erlaubt)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:coptic-20271228-07570b@kalender
+DTSTAMP:20270101T060328Z
+DTSTART;VALUE=DATE:20271228
+DTEND;VALUE=DATE:20271229
+SUMMARY:📅 19. Koiak (Kiahk) 1744 | 🐟 Geburtsfasten (Fisch erlaubt)
+DESCRIPTION:Koptisches Datum: 19. Koiak (Kiahk) 1744\nStatus: 🐟 Geburtsfasten (Fisch erlaubt)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:coptic-20271229-762b21@kalender
+DTSTAMP:20270101T060328Z
+DTSTART;VALUE=DATE:20271229
+DTEND;VALUE=DATE:20271230
+SUMMARY:📅 20. Koiak (Kiahk) 1744 | 🥗 Geburtsfasten (Mittwoch/Freitag - Streng)
+DESCRIPTION:Koptisches Datum: 20. Koiak (Kiahk) 1744\nStatus: 🥗 Geburtsfasten (Mittwoch/Freitag - Streng)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:coptic-20271230-2b9531@kalender
+DTSTAMP:20270101T060328Z
+DTSTART;VALUE=DATE:20271230
+DTEND;VALUE=DATE:20271231
+SUMMARY:📅 21. Koiak (Kiahk) 1744 | 🐟 Geburtsfasten (Fisch erlaubt)
+DESCRIPTION:Koptisches Datum: 21. Koiak (Kiahk) 1744\nStatus: 🐟 Geburtsfasten (Fisch erlaubt)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:coptic-20271231-51c861@kalender
+DTSTAMP:20270101T060328Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:📅 22. Koiak (Kiahk) 1744 | 🥗 Geburtsfasten (Mittwoch/Freitag - Streng)
+DESCRIPTION:Koptisches Datum: 22. Koiak (Kiahk) 1744\nStatus: 🥗 Geburtsfasten (Mittwoch/Freitag - Streng)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:coptic-20280101-ac09e3@kalender
+DTSTAMP:20270101T060328Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
+SUMMARY:📅 23. Koiak (Kiahk) 1744 | 🐟 Geburtsfasten (Fisch erlaubt)
+DESCRIPTION:Koptisches Datum: 23. Koiak (Kiahk) 1744\nStatus: 🐟 Geburtsfasten (Fisch erlaubt)
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR
